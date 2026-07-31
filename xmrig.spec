@@ -1,6 +1,6 @@
 Name:		xmrig
-Version:	6.22.2
-Release:	2
+Version:	6.26.0
+Release:	1
 Source0:	https://github.com/xmrig/xmrig/archive/refs/tags/v%{version}.tar.gz
 Summary:	Crypto currency miner supporting Monero
 URL:		https://github.com/xmrig/xmrig
@@ -13,7 +13,7 @@ BuildRequires:	pkgconfig(libuv)
 BuildSystem:	cmake
 
 %patchlist
-xmrig-6.22.2-allow-donate-level-0.patch
+# dropped (no longer applies): xmrig-6.26.0-allow-donate-level-0.patch
 
 %description
 XMRig is a high performance, open source, cross platform RandomX, KawPow,
