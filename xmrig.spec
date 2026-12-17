@@ -1,5 +1,5 @@
 Name:		xmrig
-Version:	6.26.0
+Version:	6.27.0
 Release:	1
 Source0:	https://github.com/xmrig/xmrig/archive/refs/tags/v%{version}.tar.gz
 Summary:	Crypto currency miner supporting Monero
